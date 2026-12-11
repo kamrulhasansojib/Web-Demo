@@ -1,0 +1,6 @@
+{
+  "name": "Demure Cleaning Services — Commercial Cleaning Concept",
+  "description": "Unofficial commercial cleaning website concept for Demure Cleaning Services in South Florida, USA.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
