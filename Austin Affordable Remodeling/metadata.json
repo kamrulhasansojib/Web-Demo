@@ -1,0 +1,6 @@
+{
+  "name": "Austin Affordable Remodeling",
+  "description": "Unofficial website design concept for Austin Affordable Remodeling in Austin, Texas, showcasing home remodeling, flooring, roofing, and general contracting services.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
